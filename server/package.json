@@ -1,0 +1,41 @@
+{
+  "name": "mediconnect-server",
+  "version": "1.0.0",
+  "description": "MediConnect - REST API booking dokter (Express + MongoDB)",
+  "main": "index.js",
+  "scripts": {
+    "setup": "node scripts/setup.js",
+    "start": "nodemon index.js",
+    "prod": "node index.js",
+    "seed": "node scripts/seed.js",
+    "demo": "node scripts/demo.js",
+    "test": "node --test tests/api.test.js"
+  },
+  "nodemonConfig": {
+    "ignore": [
+      "uploads/*",
+      "logs/*",
+      "tests/*"
+    ]
+  },
+  "engines": {
+    "node": ">=20.19"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.6",
+    "dotenv": "^16.6.1",
+    "express": "^4.22.3",
+    "express-rate-limit": "^7.5.1",
+    "jsonwebtoken": "^9.0.3",
+    "moment": "^2.31.0",
+    "mongoose": "^9.13.6",
+    "multer": "^2.5.0",
+    "nodemailer": "^10.6.7"
+  },
+  "devDependencies": {
+    "mongodb-memory-server-core": "^12.0.0",
+    "nodemon": "^3.1.11"
+  }
+}
